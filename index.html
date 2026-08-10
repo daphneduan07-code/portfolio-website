@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>段方凝 — Portfolio</title>
+  <meta name="description" content="段方凝 | Duan Fangning — Product Design portfolio. Sustainable design, industrial design, brand visual communication. SUTD Master's candidate.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Noto+Serif+SC:wght@300;400;500;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body class="loading">
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div class="loader" id="loader">
+    <div class="loader-ring-container">
+      <svg class="loader-ring" viewBox="0 0 200 200">
+        <circle class="loader-track" cx="100" cy="100" r="88" />
+        <circle class="loader-progress" cx="100" cy="100" r="88" id="loaderCircle" />
+      </svg>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+    </div>
+    <div class="loader-projects-ring" id="loaderProjectsRing">
+      <div class="loader-dot" style="--i:0"><span>Cross Joy</span></div>
+      <div class="loader-dot" style="--i:1"><span>Lumina Desk</span></div>
+      <div class="loader-dot" style="--i:2"><span>SleepGuard Bloom</span></div>
+      <div class="loader-dot" style="--i:3"><span>TeaSky Drone</span></div>
+      <div class="loader-dot" style="--i:4"><span>Mo Mou</span></div>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <div class="main-content" id="mainContent">
+
+    <!-- Film grain -->
+    <div class="grain"></div>
+
+    <!-- Reading progress -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Section dots -->
+    <nav class="section-dots" id="sectionDots">
+      <a href="#hero" class="dot active" data-section="hero" title="首页" data-i18n="dot.home"></a>
+      <a href="#education" class="dot" data-section="education" title="教育" data-i18n="dot.edu"></a>
+      <a href="#experience" class="dot" data-section="experience" title="经历" data-i18n="dot.exp"></a>
+      <a href="#projects" class="dot" data-section="projects" title="作品" data-i18n="dot.proj"></a>
+      <a href="#sideprojects" class="dot" data-section="sideprojects" title="Vibe" data-i18n="dot.vibe"></a>
+      <a href="#leadership" class="dot" data-section="leadership" title="组织" data-i18n="dot.lead"></a>
+      <a href="#awards" class="dot" data-section="awards" title="荣誉" data-i18n="dot.awards"></a>
+      <a href="#skills" class="dot" data-section="skills" title="技能" data-i18n="dot.skills"></a>
+      <a href="#contact" class="dot" data-section="contact" title="联系" data-i18n="dot.contact"></a>
+    </nav>
+
+    <!-- Nav -->
+    <nav class="nav" id="nav">
+      <a href="#hero" class="nav-logo">Daphne</a>
+      <div class="nav-links">
+        <a href="#education" data-i18n="nav.edu">教育</a>
+        <a href="#experience" data-i18n="nav.exp">经历</a>
+        <a href="#projects" data-i18n="nav.proj">项目</a>
+        <a href="#sideprojects" data-i18n="nav.vibe">Vibe</a>
+        <a href="#leadership" data-i18n="nav.lead">组织</a>
+        <a href="#awards" data-i18n="nav.awards">荣誉</a>
+        <a href="#skills" data-i18n="nav.skills">技能</a>
+        <a href="#contact" data-i18n="nav.contact">联系</a>
+        <a href="mailto:dfn18201065860@163.com" class="nav-contact-pill">dfn18201065860@163.com</a>
+        <a href="#" class="nav-contact-pill" id="langToggle">EN</a>
+      </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-signature" id="heroSig">
+        <p class="hero-welcome" data-i18n="hero.welcome">Welcome to know</p>
+        <h1 class="hero-name-plain" data-i18n="hero.name">段方凝</h1>
+        <p class="hero-typewriter" id="heroTypewriter"></p>
+      </div>
+      <div class="hero-tags" id="heroTags">
+        <span class="hero-tag" style="--tx:-290;--ty:-170;--drift:9" data-i18n="hero.tag1">🔧 工业设计</span>
+        <span class="hero-tag" style="--tx:270;--ty:-150;--drift:11" data-i18n="hero.tag2">🌱 可持续设计</span>
+        <span class="hero-tag" style="--tx:-220;--ty:150;--drift:8" data-i18n="hero.tag3">🎨 品牌视觉</span>
+        <span class="hero-tag" style="--tx:250;--ty:170;--drift:10" data-i18n="hero.tag4">🤖 AIGC 设计</span>
+        <span class="hero-tag" style="--tx:-60;--ty:-230;--drift:7" data-i18n="hero.tag5">📸 摄影</span>
+        <span class="hero-tag" style="--tx:60;--ty:220;--drift:9" data-i18n="hero.tag6">🧠 INTJ</span>
+      </div>
+      <div class="hero-scroll">
+        <span data-i18n="hero.scroll">往下翻</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== 教育经历 ===== -->
+    <section class="section" id="education">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <h2 class="section-title" data-i18n="sec.edu">从这里开始</h2>
+        <p class="section-sub" data-i18n="sec.edu.en">Education</p>
+      </div>
+      <div class="edu-rings">
+        <div class="edu-ring-card" data-edu="sutd">
+          <div class="edu-ring">
+            <svg viewBox="0 0 160 160">
+              <circle class="edu-ring-track" cx="80" cy="80" r="70" />
+              <circle class="edu-ring-fill" cx="80" cy="80" r="70" />
+            </svg>
+            <div class="edu-ring-center">
+              <span class="edu-ring-year" data-i18n="edu.sutd.year">2026-2027</span>
+              <span class="edu-ring-degree" data-i18n="edu.sutd.degree">硕士</span>
+            </div>
+          </div>
+          <div class="edu-ring-label" data-i18n="edu.sutd.name">新加坡科技设计大学</div>
+          <div class="edu-ring-sub">Singapore University of Technology and Design</div>
+          <div class="edu-ring-detail">
+            <p data-i18n="edu.sutd.line1">科技与设计理学硕士</p>
+            <p data-i18n="edu.sutd.line2">可持续产品设计</p>
+            <p class="edu-detail-en" data-i18n="edu.sutd.d3">Design for Sustainability 可持续设计</p>
+            <p class="edu-detail-en" data-i18n="edu.sutd.d4">聚焦可持续产品全生命周期设计</p>
+            <p class="edu-detail-en" data-i18n="edu.sutd.d5">Product Representation, Manufacturing and Assembly 产品表达、制造与装配</p>
+            <p class="edu-detail-en" data-i18n="edu.sutd.d6">设计制造一体化</p>
+          </div>
+        </div>
+        <div class="edu-ring-card" data-edu="ncut">
+          <div class="edu-ring">
+            <svg viewBox="0 0 160 160">
+              <circle class="edu-ring-track" cx="80" cy="80" r="70" />
+              <circle class="edu-ring-fill" cx="80" cy="80" r="70" />
+            </svg>
+            <div class="edu-ring-center">
+              <span class="edu-ring-year" data-i18n="edu.ncut.year">2022-2026</span>
+              <span class="edu-ring-degree" data-i18n="edu.ncut.degree">本科</span>
+            </div>
+          </div>
+          <div class="edu-ring-label" data-i18n="edu.ncut.name">北方工业大学</div>
+          <div class="edu-ring-sub">North China University of Technology</div>
+          <div class="edu-ring-detail">
+            <p data-i18n="edu.ncut.line1">机械与材料工程学院</p>
+            <p data-i18n="edu.ncut.line2">工业设计</p>
+            <p class="edu-detail-en" data-i18n="edu.ncut.d3">GPA 3.7 / 4.0</p>
+            <p class="edu-detail-en" data-i18n="edu.ncut.d4">核心课程：标志与文字设计（94）、工业设计概论（94）、产品表现技法（92）、版式设计（92）</p>
+            <p class="edu-detail-en" data-i18n="edu.ncut.d5">毕业设计《儿童书法启蒙智能产品设计》获2026届优秀毕业设计</p>
+            <p class="edu-detail-en" data-i18n="edu.ncut.d6">2023-2024学年 思想品德二等、学习二等、创新一等奖学金</p>
+            <p class="edu-detail-en" data-i18n="edu.ncut.d7">2023-2024学年 校级优秀团干部</p>
+            <p class="edu-detail-en" data-i18n="edu.ncut.d8">2022-2023学年 校级优秀学生干部</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 实习经历 ===== -->
+    <section class="section section--full" id="experience">
+      <div class="section-header">
+        <span class="section-number">02</span>
+        <h2 class="section-title" data-i18n="sec.exp">到任何地方</h2>
+        <p class="section-sub" data-i18n="sec.exp.en">Experience</p>
+      </div>
+      <div class="exp-carousel" id="expCarousel">
+        <div class="exp-cards" id="expCards">
+          <div class="exp-card glass" data-exp="ruderfinn" tabindex="0" role="button" aria-label="罗德公关实习经历">
+            <div class="exp-card-front">
+              <span class="exp-card-tag" data-i18n="exp.ruderfinn.tag">核心经历</span>
+              <h3 data-i18n="exp.ruderfinn.name">Ruder Finn</h3>
+              <p data-i18n="exp.ruderfinn.role">视觉设计与品牌传播</p>
+              <span class="exp-card-year" data-i18n="exp.ruderfinn.year">2026.02 – 2026.06</span>
+              <span class="exp-card-hint" data-i18n="exp.hint">点击查看 →</span>
+            </div>
+          </div>
+          <div class="exp-card glass" data-exp="nanshao" tabindex="0" role="button" aria-label="南邵镇社区实习经历">
+            <div class="exp-card-front">
+              <span class="exp-card-tag" data-i18n="exp.nanshao.tag">实习</span>
+              <h3 data-i18n="exp.nanshao.name">南邵镇社区</h3>
+              <p data-i18n="exp.nanshao.role">视觉设计师助理</p>
+              <span class="exp-card-year" data-i18n="exp.nanshao.year">2025.05 – 2025.07</span>
+              <span class="exp-card-hint" data-i18n="exp.hint">点击查看 →</span>
+            </div>
+          </div>
+          <div class="exp-card glass" data-exp="qingnian" tabindex="0" role="button" aria-label="青年文摘实习经历">
+            <div class="exp-card-front">
+              <span class="exp-card-tag" data-i18n="exp.qingnian.tag">实习</span>
+              <h3 data-i18n="exp.qingnian.name">青年文摘</h3>
+              <p data-i18n="exp.qingnian.role">彩版实习编辑</p>
+              <span class="exp-card-year" data-i18n="exp.qingnian.year">2022.09 – 2023.01</span>
+              <span class="exp-card-hint" data-i18n="exp.hint">点击查看 →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Detail panel slides in from right -->
+      <div class="exp-detail-panel glass" id="expDetail">
+        <button class="exp-detail-close" id="expDetailClose">×</button>
+        <div class="exp-detail-content" id="expDetailContent"></div>
+      </div>
+    </section>
+
+    <!-- ===== 设计项目 ===== -->
+    <section class="section section--full" id="projects">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <h2 class="section-title" data-i18n="sec.proj">作品收集录</h2>
+        <p class="section-sub" data-i18n="sec.proj.en">Selected Works</p>
+      </div>
+      <div class="cylinder-stage" id="cylinderStage">
+        <div class="cylinder-container" id="cylinderContainer">
+          <div class="cylinder-item" data-project="crossjoy" style="--rot:0deg">
+            <div class="cylinder-card glass">
+              <img src="images/crossjoy_01.JPG?v=2" alt="Cross Joy" loading="eager">
+              <div class="cylinder-card-label">Cross Joy</div>
+            </div>
+          </div>
+          <div class="cylinder-item" data-project="lumina" style="--rot:72deg">
+            <div class="cylinder-card glass">
+              <img src="images/lumina_01.JPG" alt="lumina Desk" loading="eager">
+              <div class="cylinder-card-label">lumina Desk</div>
+            </div>
+          </div>
+          <div class="cylinder-item" data-project="bloom" style="--rot:144deg">
+            <div class="cylinder-card glass">
+              <img src="images/bloom_01.JPG" alt="SleepGuard Bloom" loading="eager">
+              <div class="cylinder-card-label">SleepGuard Bloom</div>
+            </div>
+          </div>
+          <div class="cylinder-item" data-project="teasky" style="--rot:216deg">
+            <div class="cylinder-card glass">
+              <img src="images/teasky_01.JPG" alt="TeaSky Drone" loading="eager">
+              <div class="cylinder-card-label">TeaSky Drone</div>
+            </div>
+          </div>
+          <div class="cylinder-item" data-project="momo" style="--rot:288deg">
+            <div class="cylinder-card glass">
+              <img src="images/01_封面.png" alt="Mo Mou" loading="eager">
+              <div class="cylinder-card-label">Mo Mou</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cylinder-hint" data-i18n="cyl.hint">← 拖动旋转 →</div>
+      <!-- Project detail overlay -->
+      <div class="project-detail-overlay" id="projectDetail">
+        <button class="project-detail-close" id="projectDetailClose">×</button>
+        <div class="project-detail-inner" id="projectDetailInner"></div>
+      </div>
+
+      <!-- Image lightbox -->
+      <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">×</button>
+        <button class="lightbox-arrow prev" id="lightboxPrev">←</button>
+        <button class="lightbox-arrow next" id="lightboxNext">→</button>
+        <div class="lightbox-counter" id="lightboxCounter"></div>
+        <div class="lightbox-img-wrap" id="lightboxImgWrap"></div>
+      </div>
+    </section>
+
+    <!-- ===== 业余项目 ===== -->
+    <section class="section" id="sideprojects">
+      <div class="section-header">
+        <span class="section-number">04</span>
+        <h2 class="section-title" data-i18n="sec.vibe">灵感造物</h2>
+        <p class="section-sub" data-i18n="sec.vibe.en">Vibe Coding</p>
+      </div>
+
+      <!-- Row 1: Laptop (left) + Description (right) -->
+      <div class="sp-row">
+        <div class="sp-device sp-laptop">
+          <div class="sp-laptop-lid">
+            <div class="sp-laptop-bezel">
+              <div class="sp-laptop-screen" id="briefingScreen">
+                <img src="images/briefing-home.jpg" alt="Daphne 每日资讯" class="sp-screenshot" id="briefingImg">
+              </div>
+            </div>
+            <div class="sp-laptop-camera"></div>
+          </div>
+          <div class="sp-laptop-base"></div>
+        </div>
+        <div class="sp-desc-card sp-desc-right">
+          <div class="sp-tape sp-tape-tl"></div>
+          <div class="sp-paperclip">&#9711;</div>
+          <h3 class="sp-desc-title" data-i18n="sp.briefing.title">Daphne 每日资讯</h3>
+          <p class="sp-desc-role" data-i18n="sp.briefing.role">AI 定制日报 · 每日推送</p>
+          <div class="sp-desc-body">
+            <p data-i18n-html="sp.briefing.d1">每个清晨，一份由 AI 驱动的个人定制日报准时推送到桌面飞书，覆盖<em>可持续产品设计</em>、<em>设计审美</em>、<em>外企求职</em>、<em>AI 动态</em>和<em>AI 自媒体</em>五个板块。</p>
+            <p data-i18n="sp.briefing.d2">初衷很简单：信息太多，真正值得读的太少。与其被算法喂养，不如让 AI 替我筛选——按我的专业方向、职业规划和审美偏好来。每天 12 条精选，25 分钟读完，把「刷手机」变成「看世界」。</p>
+          </div>
+          <span class="sp-desc-hint" data-i18n="sp.briefing.hint">点击屏幕任意位置 → 切换详情页</span>
+        </div>
+      </div>
+
+      <!-- Row 2: Description (left) + Phone (right) -->
+      <div class="sp-row">
+        <div class="sp-desc-card sp-desc-left">
+          <div class="sp-tape sp-tape-bl"></div>
+          <div class="sp-paperclip">&#9711;</div>
+          <h3 class="sp-desc-title" data-i18n="sp.snitch.title">金色飞贼收容所</h3>
+          <p class="sp-desc-role" data-i18n="sp.snitch.role">灵感收藏夹 · 个人维基</p>
+          <div class="sp-desc-body">
+            <p data-i18n-html="sp.snitch.d1">名字来自《哈利·波特》——金色飞贼飞得极快、极难捕捉，就像日常中一闪而过的想法。这里收藏着那些「差点被忘掉」的东西：<em>读到的好句子</em>、<em>突然的想法</em>、<em>好用的工具</em>、<em>想去的设计展</em>、<em>做过的梦</em>。</p>
+            <p data-i18n="sp.snitch.d2">不是为了给别人看，是为了不让好东西溜走。每一个分类都是一只被捉住的飞贼。</p>
+          </div>
+          <span class="sp-desc-hint" data-i18n="sp.snitch.hint">悬停主页各区域 → 点击探索不同收藏</span>
+        </div>
+        <div class="sp-device sp-phone">
+          <div class="sp-phone-body">
+            <div class="sp-phone-notch-dynamic"></div>
+            <div class="sp-phone-screen" id="snitchScreen">
+              <img src="images/snitch-home.jpg" alt="金色飞贼收容所" class="sp-screenshot" id="snitchImg">
+              <div class="sp-hotspots" id="snitchHotspots">
+                <div class="sp-hotspot" data-from="home" data-to="meditation" style="top:41%;left:13%;right:75%;height:7%"></div>
+                <div class="sp-hotspot" data-from="home" data-to="video" style="top:51%;left:11%;right:25%;height:7%"></div>
+                <div class="sp-hotspot" data-from="home" data-to="room" style="top:42%;left:43%;right:34%;height:7%"></div>
+                <div class="sp-hotspot" data-from="meditation" data-to="follow" style="top:40%;left:38%;right:50%;height:3.5%"></div>
+              </div>
+              <div class="sp-back-btn" id="snitchBack" data-i18n="sp.back">← 返回主页</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 组织经历 ===== -->
+    <section class="section" id="leadership">
+      <div class="section-header">
+        <span class="section-number">05</span>
+        <h2 class="section-title" data-i18n="sec.lead">师友相伴</h2>
+        <p class="section-sub" data-i18n="sec.lead.en">Leadership</p>
+      </div>
+      <div class="sticky-board">
+        <div class="sticky-note fade-up" style="--rot:-3deg;--color:#fdf2e3">
+          <div class="sticky-pin"></div>
+          <div class="sticky-photo">
+            <img src="images/leadership-party.jpg" alt="党支部组织活动" loading="lazy">
+          </div>
+          <span class="sticky-year">2024 — 2026</span>
+          <h4 data-i18n="lead.party.name">工设本科学生党支部</h4>
+          <p data-i18n="lead.party.role">组织委员</p>
+          <div class="sticky-detail">
+            <p data-i18n="lead.party.d1">· 组织每月政治理论学习，确保支部成员及时学习领会党的方针政策，提升政治素养。</p>
+            <p data-i18n="lead.party.d2">· 策划并执行"学习二十大，奋进新征程"主题党日活动，提升党员的凝聚力。</p>
+            <p data-i18n="lead.party.d3">· 负责发展党员工作，严格把控发展流程，确保发展党员质量。</p>
+          </div>
+        </div>
+        <div class="sticky-note fade-up" style="--rot:2deg;--color:#f5efe4">
+          <div class="sticky-pin"></div>
+          <div class="sticky-photo">
+            <img src="images/leadership-youthleague.jpg" alt="团委组织活动" loading="lazy">
+          </div>
+          <span class="sticky-year">2023 — 2024</span>
+          <h4 data-i18n="lead.youth.name">机械与材料工程学院团委</h4>
+          <p data-i18n="lead.youth.role">组织部部长</p>
+          <div class="sticky-detail">
+            <p data-i18n="lead.youth.d1">· 统筹团员发展与选拔工作：负责学院团员"推优入党"及"入团"选拔工作的组织与协调，确保流程符合规范。</p>
+            <p data-i18n="lead.youth.d2">· 协同组织评优活动：与校团委紧密合作，组织"五四评优"、"一二·九评优"等专项活动，完成申报材料的严格审核和候选人公示。</p>
+            <p data-i18n="lead.youth.d3">· 高效完成团务管理：高效完成全院毕业生团员的团组织关系转接与档案核查工作，确保转接工作的准确性和及时性；同时负责团费的收缴工作。</p>
+          </div>
+        </div>
+        <div class="sticky-note fade-up" style="--rot:-1.5deg;--color:#faf3e9">
+          <div class="sticky-pin"></div>
+          <div class="sticky-photo">
+            <img src="images/leadership-sports.jpg" alt="学生会体育部活动" loading="lazy">
+          </div>
+          <span class="sticky-year">2022 — 2023</span>
+          <h4 data-i18n="lead.sports.name">北方工业大学学生会体育部</h4>
+          <p data-i18n="lead.sports.role">干事</p>
+          <div class="sticky-detail">
+            <p data-i18n="lead.sports.d1">· 内容运营：负责校学生会体育部微信公众号的内容运营，完成文章撰写、排版设计、封面制作、视频拍摄与剪辑等工作，平均推送阅读量达 6500+，最高单篇阅读量突破 8000。</p>
+            <p data-i18n="lead.sports.d2">· 活动策划与执行：策划并执行"新生篮球赛"和"篮球联赛"，承担赛事记录、前期沟通协调、现场调度管理等多项职责，参与人数超过 500 人。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 荣誉奖项 ===== -->
+    <section class="section" id="awards">
+      <div class="section-header">
+        <span class="section-number">06</span>
+        <h2 class="section-title" data-i18n="sec.awards">路上拾到的星星</h2>
+        <p class="section-sub" data-i18n="sec.awards.en">Honors</p>
+      </div>
+      <div class="awards-trophy-grid">
+        <div class="award-medal fade-up" data-tier="gold" style="--i:0">
+          <div class="medal-ribbon"></div>
+          <div class="medal-disc">
+            <span class="medal-icon">✦</span>
+          </div>
+          <span class="medal-name" data-i18n="award.patent">外观设计专利</span>
+        </div>
+        <div class="award-medal fade-up" data-tier="silver" style="--i:1">
+          <div class="medal-ribbon"></div>
+          <div class="medal-disc">
+            <span class="medal-icon">✶</span>
+          </div>
+          <span class="medal-name" data-i18n="award.milan">米兰设计艺术奖 铜奖</span>
+        </div>
+        <div class="award-medal fade-up" data-tier="silver" style="--i:2">
+          <div class="medal-ribbon"></div>
+          <div class="medal-disc">
+            <span class="medal-icon">✶</span>
+          </div>
+          <span class="medal-name" data-i18n="award.bjdesign">北京市工业设计大赛 二等奖</span>
+        </div>
+        <div class="award-medal fade-up" data-tier="silver" style="--i:3">
+          <div class="medal-ribbon"></div>
+          <div class="medal-disc">
+            <span class="medal-icon">✶</span>
+          </div>
+          <span class="medal-name" data-i18n="award.culture">北京市大学生文创设计大赛 二等奖</span>
+        </div>
+        <div class="award-medal fade-up" data-tier="silver" style="--i:4">
+          <div class="medal-ribbon"></div>
+          <div class="medal-disc">
+            <span class="medal-icon">✶</span>
+          </div>
+          <span class="medal-name" data-i18n="award.ai">中国机器人及人工智能大赛 北京市二等奖</span>
+        </div>
+        <div class="award-medal fade-up" data-tier="silver" style="--i:5">
+          <div class="medal-ribbon"></div>
+          <div class="medal-disc">
+            <span class="medal-icon">✶</span>
+          </div>
+          <span class="medal-name" data-i18n="award.car1">大学生智能汽车竞赛（ROS无人车）国家级二等奖</span>
+        </div>
+        <div class="award-medal fade-up" data-tier="bronze" style="--i:6">
+          <div class="medal-ribbon"></div>
+          <div class="medal-disc">
+            <span class="medal-icon">◆</span>
+          </div>
+          <span class="medal-name" data-i18n="award.robot">中国教育机器人大赛 国家级三等奖</span>
+        </div>
+        <div class="award-medal fade-up" data-tier="bronze" style="--i:7">
+          <div class="medal-ribbon"></div>
+          <div class="medal-disc">
+            <span class="medal-icon">◆</span>
+          </div>
+          <span class="medal-name" data-i18n="award.car2">大学生智能汽车竞赛（创意设计）国家级三等奖</span>
+        </div>
+        <div class="award-medal fade-up" data-tier="bronze" style="--i:8">
+          <div class="medal-ribbon"></div>
+          <div class="medal-disc">
+            <span class="medal-icon">◆</span>
+          </div>
+          <span class="medal-name" data-i18n="award.ruikang">睿抗机器人开发者大赛 河北省三等奖</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 专业技能 ===== -->
+    <section class="section" id="skills">
+      <div class="section-header">
+        <span class="section-number">07</span>
+        <h2 class="section-title" data-i18n="sec.skills">趁手工具</h2>
+        <p class="section-sub" data-i18n="sec.skills.en">Skills</p>
+      </div>
+      <div class="skills-orbit-stage">
+        <div class="skills-avatar-ring" id="skillsAvatarRing">
+          <!-- Central avatar -->
+          <div class="skills-avatar glass">
+            <img src="images/avatar.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:center 25%">
+          </div>
+          <!-- Orbiting skill badges -->
+          <div class="skill-orbiter" style="--orbit:0deg;--orbit-r:230px">
+            <div class="skill-badge glass" data-tip-key="skills.rhino" data-tip="参数化建模与产品造型设计">
+              <span class="skill-badge-icon">⬡</span>
+              <span class="skill-badge-label">Rhino</span>
+            </div>
+          </div>
+          <div class="skill-orbiter" style="--orbit:72deg;--orbit-r:230px">
+            <div class="skill-badge glass" data-tip-key="skills.sw" data-tip="工程结构设计与制图">
+              <span class="skill-badge-icon">▣</span>
+              <span class="skill-badge-label">SolidWorks</span>
+            </div>
+          </div>
+          <div class="skill-orbiter" style="--orbit:144deg;--orbit-r:230px">
+            <div class="skill-badge glass" data-tip-key="skills.keyshot" data-tip="产品渲染与材质表现">
+              <span class="skill-badge-icon">◇</span>
+              <span class="skill-badge-label">KeyShot</span>
+            </div>
+          </div>
+          <div class="skill-orbiter" style="--orbit:216deg;--orbit-r:230px">
+            <div class="skill-badge glass" data-tip-key="skills.figma" data-tip="界面设计与原型交互">
+              <span class="skill-badge-icon">◎</span>
+              <span class="skill-badge-label">Figma</span>
+            </div>
+          </div>
+          <div class="skill-orbiter" style="--orbit:288deg;--orbit-r:230px">
+            <div class="skill-badge glass" data-tip-key="skills.aigc" data-tip="AI 驱动的产品概念生成与功能定义">
+              <span class="skill-badge-icon">◈</span>
+              <span class="skill-badge-label">AIGC</span>
+            </div>
+          </div>
+        </div>
+        <p class="skills-hint" data-i18n="skills.hint">悬停标签查看详情</p>
+        <!-- Floating extras -->
+        <div class="skills-extras">
+          <span class="skill-easter-egg" data-tip-key="skills.calligraphy" data-tip="硬笔六级 ·「墨眸」选题原点" data-i18n="skills.egg1">书法</span>
+          <span class="skill-easter-egg" data-tip-key="skills.en" data-tip="雅思 6.0 · CET-4" data-i18n="skills.egg2">EN</span>
+          <span class="skill-easter-egg" data-tip-key="skills.writing" data-tip="品牌叙事与内容策略" data-i18n="skills.egg3">写作</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 联系 ===== -->
+    <section class="section contact" id="contact">
+      <div class="contact-content">
+        <h2 class="contact-title" data-i18n="contact.title">保持联系</h2>
+        <p class="contact-text" data-i18n="contact.text">对我的作品感兴趣，或只是想打个招呼——随时联系。</p>
+        <div class="contact-links">
+          <a href="mailto:dfn18201065860@163.com" class="contact-link glass">
+            <span class="contact-value">dfn18201065860@163.com</span>
+          </a>
+          <a href="mailto:daphneduan07@gmail.com" class="contact-link glass">
+            <span class="contact-value">daphneduan07@gmail.com</span>
+          </a>
+          <a href="tel:18201065860" class="contact-link glass">
+            <span class="contact-label" data-i18n="contact.phone">电话</span>
+            <span class="contact-value">18201065860</span>
+          </a>
+        </div>
+        <p class="contact-credits" data-i18n="contact.credits">期待与您一起创造价值</p>
+      </div>
+    </section>
+
+  </div><!-- /main-content -->
+
+  <script src="js/i18n.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
