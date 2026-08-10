@@ -617,7 +617,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { thumb: 'images/teasky_03.png', label: '用户研究' },
         { thumb: 'images/teasky_04.png', label: '用户旅程图' },
         { thumb: 'images/teasky_05.png', label: '系统架构' },
-        { thumb: 'images/teasky_06.png', label: '产品模型' },
+        { thumb: 'images/teasky_06.jpg', label: '产品模型' },
         { thumb: 'images/teasky_07.png', label: '故事板' }
       ]
     },
