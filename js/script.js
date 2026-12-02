@@ -259,15 +259,15 @@ document.addEventListener('DOMContentLoaded', () => {
       title: { zh: '罗德公关 <span>Ruder Finn</span>', en: 'Ruder Finn <span>Public Relations</span>' },
       role: { zh: '2026.02 – 2026.06 · 视觉设计与品牌传播 Marcom', en: '2026.02 – 2026.06 · Visual Design & Brand Communication Marcom' },
       details: { zh: [
-        '负责美诺酒店集团微信、小红书、抖音全平台内容策划与视觉产出，带动公众号平均阅读量提升97.7%，月度阅读中位数增长超140倍。',
-        '主导 vivo × UNESCO"Capture the Future"全球青年影像公益计划品牌视觉工作，统筹 UNESCO 联名 KV 与三地跨文化传播素材，将公益叙事转化为统一视觉系统，服务博鳌亚洲论坛2026年会品牌传播需求。',
-        '发起并落地"声声有息"科技助残公益计划无障碍设计项目，针对普通嘉宾与视障用户分别设计邀请函，将包容性设计原则转化为商业传播交付物，获客户书面认可。',
-        '参与Vespa（比亚乔集团）80周年纪念活动及Embraer大中华区品牌公关竞标的视觉化方案制作，支持跨国企业亚太传播策略。'
+        '负责 vivo × UNESCO“Capture the Future”全球青年影像公益计划的联名 KV（16:9 / 4:5），以及 vivo 连续第五年亮相博鳌亚洲论坛2026年会的新闻配图。',
+        '参与 vivo“声声有息”公益计划（联合中国残疾人福利基金会）：提出无障碍设计思路，完成2026用户交流日嘉宾与用户邀请函。',
+        '完成 Embraer E-Jets E2 大中华区提案的公众号长图文、网页 banner 与横竖版海报；参与 Vespa（比亚乔集团）80周年纪念活动视觉方案。',
+        '负责美诺酒店集团旗下8个品牌的微信、小红书、抖音内容视觉，累计30+篇，含微信 SVG 互动长图；公众号平均阅读量提升97.7%，月度阅读中位数增长超140倍。'
       ], en: [
-        'Led content strategy and visual production across WeChat, Xiaohongshu, and Douyin for Minor Hotels Group, driving a 97.7% increase in average article reads and a 140x growth in median monthly readership.',
-        'Directed brand visual work for the vivo × UNESCO "Capture the Future" global youth photography initiative, coordinating UNESCO co-branded key visuals and cross-cultural communication materials across three regions, serving Boao Forum for Asia 2026 brand communication needs.',
-        'Initiated and delivered the "Sound of Silence" accessible design project for a tech-assisted disability public welfare program, designing separate invitations for general guests and visually impaired users, translating inclusive design principles into commercial deliverables with written client recognition.',
-        'Contributed visual proposals for Vespa (Piaggio Group) 80th anniversary campaign and Embraer Greater China PR pitch, supporting multinational APAC communication strategies.'
+        'vivo × UNESCO "Capture the Future": designed the co-branded key visual (16:9 and 4:5) and press visuals for vivo\'s fifth consecutive appearance at the Boao Forum for Asia 2026.',
+        'vivo "Voice and Interest" accessibility programme (with the China Foundation for Disabled Persons): proposed an inclusive-design approach and designed the 2026 User Day invitations for guests and users.',
+        'Embraer: designed the WeChat long-form article, web banners and horizontal and vertical posters for the E-Jets E2 Greater China PR pitch; contributed visual proposals for Vespa\'s 80th-anniversary campaign.',
+        'Minor Hotels: designed 30+ WeChat, Xiaohongshu and Douyin posts across 8 hotel brands, including interactive SVG WeChat articles. Average WeChat readership rose 97.7% and monthly median readership 140-fold.'
       ]},
       insight: { zh: '"在乙方，设计不是表达自己，是替不同品牌找到各自该说的话。"', en: '"On the agency side, design isn\'t about expressing yourself — it\'s about finding the right voice for each brand."' },
       illust: '<img src="images/exp-illust-罗德.png" alt="" class="exp-detail-illust">'

@@ -43,7 +43,7 @@
     // Nav
     'nav.edu': 'Education', 'nav.exp': 'Experience', 'nav.proj': 'Projects',
     'nav.vibe': 'Vibe', 'nav.lead': 'Orgs', 'nav.awards': 'Honors',
-    'nav.skills': 'Skills', 'nav.contact': 'Contact',
+    'nav.skills': 'Skills', 'nav.contact': 'Contact', 'nav.pdf': 'Portfolio PDF',
     'dot.home': 'Home', 'dot.edu': 'Education', 'dot.exp': 'Experience',
     'dot.proj': 'Works', 'dot.vibe': 'Vibe', 'dot.lead': 'Leadership',
     'dot.awards': 'Honors', 'dot.skills': 'Skills', 'dot.contact': 'Contact',
@@ -72,6 +72,7 @@
     'award.patent': 'Design Patent',
     'award.milan': 'Milan Design Award — Bronze',
     'award.bjdesign': 'Beijing Industrial Design Competition — 2nd Prize',
+    'award.bjstudent': 'Beijing College Student Industrial Design Competition 2026 — 3rd Prize',
     'award.culture': 'Beijing University Cultural & Creative Design — 2nd Prize',
     'award.ai': 'China Robot & AI Competition — Beijing 2nd Prize',
     'award.car1': 'National Intelligent Vehicle Competition (ROS) — 2nd Prize',
