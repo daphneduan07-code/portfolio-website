@@ -69,10 +69,10 @@
     'exp.hint': 'Click to view →',
     'exp.ruderfinn.hint': 'Click to view →',
     // Awards
-    'award.patent': 'Design Patent',
+    'award.patent': 'Design Patent (2026)',
     'award.milan': 'Milan Design Award — Bronze',
-    'award.bjdesign': 'Beijing Industrial Design Competition — 2nd Prize',
-    'award.bjstudent': 'Beijing College Student Industrial Design Competition 2026 — 3rd Prize',
+    'award.bjdesign': 'Beijing Industrial Design Competition 2025 — 2nd Prize',
+    'award.bjstudent': 'Beijing Industrial Design Competition 2026 — 3rd Prize',
     'award.culture': 'Beijing University Cultural & Creative Design — 2nd Prize',
     'award.ai': 'China Robot & AI Competition — Beijing 2nd Prize',
     'award.car1': 'National Intelligent Vehicle Competition (ROS) — 2nd Prize',
